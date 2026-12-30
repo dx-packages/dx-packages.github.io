@@ -1,0 +1,55 @@
+{
+  "name": "dx-data-js",
+  "version": "5.0.0",
+  "description": "Reactive state management for JavaScript & TypeScript. Zero-dependency & ESM-only. DATAX: proxy-based store with swappable reactivity adapters (Vanilla, Angular, etc.) and deep object interception. DATA: lightweight property interceptor with stackable get/set middleware.",
+  "type": "module",
+  "main": "index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "DX",
+    "Developer",
+    "Experience",
+    "State",
+    "State-management",
+    "Data",
+    "Data-management",
+    "Reactive",
+    "Reactive-state",
+    "Reactive-adapter",
+    "Reactive-agnostic",
+    "Lightweight",
+    "Zero-dependency",
+    "Dependency-free",
+    "Angular",
+    "Signals"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "OKZGN",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/okzgn/dx-data-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/okzgn/dx-data-js/issues"
+  },
+  "homepage": "https://github.com/okzgn/dx-data-js#readme"
+}

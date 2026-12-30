@@ -1,0 +1,51 @@
+{
+  "name": "dx-central-js",
+  "version": "4.0.0",
+  "description": "A robust, zero-dependency system to manage application configurations and shared state. It enforces strict immutability, ensuring your configuration objects are effectively Write Once Read Many.",
+  "type": "module",
+  "main": "index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "DX",
+    "Developer",
+    "Experience",
+    "State",
+    "State-management",
+    "Configuration",
+    "Configuration-management",
+    "Write-Once-Read-Many",
+    "WORM",
+    "Lightweight",
+    "Zero-dependency",
+    "Dependency-free"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "OKZGN",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/okzgn/dx-central-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/okzgn/dx-central-js/issues"
+  },
+  "homepage": "https://github.com/okzgn/dx-central-js#readme"
+}

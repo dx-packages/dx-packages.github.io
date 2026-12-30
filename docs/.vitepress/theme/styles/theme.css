@@ -1,0 +1,310 @@
+/* DX Packages: graphite neutrals and one accent, kraft, the color of cardboard. Any other
+   color in the site means something: a library, or the result of an operation. */
+:root {
+  --vp-font-family-base: 'Schibsted Grotesk Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --dx-kraft: #b5895a;
+  --dx-kraft-text: #80592f;
+  --dx-kraft-soft: rgba(181, 137, 90, 0.16);
+  --dx-solid: #1d1d1b;
+  --dx-solid-hover: #3c3c38;
+  --dx-on-solid: #ffffff;
+  --dx-title: #1d1d1b;
+  --dx-ok: #2c7a45;
+  --dx-warn: #8f6200;
+  --dx-error: #b8321a;
+  --dx-shadow: 0 1px 2px rgba(29, 29, 27, 0.04), 0 8px 24px -14px rgba(29, 29, 27, 0.2);
+  --dx-shadow-lg: 0 2px 4px rgba(29, 29, 27, 0.04), 0 26px 48px -28px rgba(29, 29, 27, 0.36);
+
+  --vp-c-brand-1: #1d1d1b;
+  --vp-c-brand-2: #55554e;
+  --vp-c-brand-3: #1d1d1b;
+  --vp-c-brand-soft: rgba(29, 29, 27, 0.07);
+
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f8f8f6;
+  --vp-c-bg-soft: #f2f2ef;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-text-1: #1d1d1b;
+  --vp-c-text-2: #55554e;
+  --vp-c-text-3: #717169;
+  --vp-c-divider: #e6e6e1;
+  --vp-c-gutter: #ecece8;
+  --vp-c-border: #d2d2cb;
+
+  --vp-code-color: #3a3a35;
+  --vp-code-block-bg: #f6f6f3;
+  --vp-code-line-highlight-color: var(--dx-kraft-soft);
+  --vp-code-font-size: 0.8125em;
+
+  --vp-home-hero-name-color: var(--dx-title);
+  --vp-nav-logo-height: 26px;
+  --vp-local-search-highlight-bg: var(--dx-kraft-soft);
+  --vp-local-search-highlight-text: var(--vp-c-text-1);
+
+  /* The same colors as in config/code-themes.mts. */
+  --tok-comment: #6a6a61;
+  --tok-string: #4f6b2a;
+  --tok-keyword: #3d5f86;
+  --tok-constant: #8a5a1c;
+  --tok-function: #1d1d1b;
+}
+
+.dark {
+  --dx-kraft: #d2a877;
+  --dx-kraft-text: #dcb68a;
+  --dx-kraft-soft: rgba(210, 168, 119, 0.16);
+  --dx-solid: #ecebe6;
+  --dx-solid-hover: #ffffff;
+  --dx-on-solid: #161614;
+  --dx-title: #f3f1ea;
+  --dx-ok: #6cc98a;
+  --dx-warn: #e4b44c;
+  --dx-error: #ff8f78;
+  --dx-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --dx-shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 48px -24px rgba(0, 0, 0, 0.7);
+
+  --vp-c-brand-1: #ecebe6;
+  --vp-c-brand-2: #b9b8ae;
+  --vp-c-brand-3: #ecebe6;
+  --vp-c-brand-soft: rgba(236, 235, 230, 0.1);
+
+  --vp-c-bg: #161614;
+  --vp-c-bg-alt: #111110;
+  --vp-c-bg-soft: #20201d;
+  --vp-c-bg-elv: #1c1c1a;
+  --vp-c-text-1: #ecebe6;
+  --vp-c-text-2: #b3b2a8;
+  --vp-c-text-3: #8f8e84;
+  --vp-c-divider: #2d2d29;
+  --vp-c-gutter: #0c0c0b;
+  --vp-c-border: #43433d;
+
+  --vp-code-color: #dddcd5;
+  --vp-code-block-bg: #10100f;
+
+  --tok-comment: #9a998e;
+  --tok-string: #b2c487;
+  --tok-keyword: #9dbad8;
+  --tok-constant: #dcb381;
+  --tok-function: #f3f1ea;
+}
+
+/* Code is shown as it is typed: no `=>` or `//` drawn as a single sign. */
+code,
+pre,
+kbd,
+textarea {
+  font-variant-ligatures: none;
+}
+
+input,
+select {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(181, 137, 90, 0.32);
+}
+
+/* Each library section has its own accent. */
+.dx-section-object { --lib: #0065ca; --lib-dark: #6fb4ff; }
+.dx-section-save { --lib: #c6460c; --lib-dark: #ff9a57; }
+.dx-section-data { --lib: #0b7f86; --lib-dark: #4fd1d9; }
+.dx-section-central { --lib: #6247c9; --lib-dark: #ae9cff; }
+.dx-section-bind { --lib: #27794a; --lib-dark: #5fd08f; }
+
+[style*='--lib'],
+[class*='dx-section-'] {
+  --lib-color: var(--lib);
+}
+.dark [style*='--lib'],
+.dark [class*='dx-section-'] {
+  --lib-color: var(--lib-dark);
+}
+
+/* ── Documentation pages ─────────────────────────────────────────────────── */
+
+.vp-doc h1,
+.vp-doc h2 {
+  color: var(--dx-title);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.vp-doc h1 {
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.vp-doc h2 {
+  border-top-color: var(--vp-c-divider);
+}
+
+.vp-doc a:not(.dx-btn, .header-anchor) {
+  text-decoration-color: var(--dx-kraft);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.vp-doc a:not(.dx-btn, .header-anchor):hover {
+  color: var(--dx-kraft-text);
+}
+
+.vp-doc .header-anchor {
+  color: var(--dx-kraft-text);
+}
+
+.vp-doc div[class*='language-'] {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+}
+
+.vp-doc table {
+  font-size: 0.93em;
+}
+
+.vp-doc th {
+  text-align: left;
+}
+
+.vp-doc .custom-block {
+  border-radius: 10px;
+}
+
+[class*='dx-section-'] .VPSidebarItem.is-active > .item > .indicator {
+  background-color: var(--lib-color);
+}
+
+[class*='dx-section-'] .VPSidebarItem.is-active > .item > .link > .text {
+  color: var(--lib-color);
+}
+
+/* ── Brand ───────────────────────────────────────────────────────────────── */
+
+.dx-mark {
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+
+.dx-mark__lid {
+  fill: var(--lib-color, var(--dx-kraft));
+}
+
+.dx-mark__tape {
+  fill: color-mix(in srgb, var(--lib-color, var(--dx-kraft)) 55%, #fff);
+}
+
+.dx-mark__lid,
+.dx-mark__tape {
+  transition: fill 0.3s;
+}
+
+.VPNavBarTitle .title {
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.VPNavBarTitle .dx-mark {
+  font-size: 28px;
+}
+
+.VPNavBarMenuLink:not(.active),
+.VPNavBarMenuGroup:not(.active) .button > .text {
+  color: var(--vp-c-text-2) !important;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuGroup:hover .button > .text {
+  color: var(--vp-c-text-1) !important;
+}
+
+.VPNavBarMenuLink.active > span,
+.VPNavBarMenuGroup.active .button > .text > span:first-child {
+  box-shadow: 0 2px 0 var(--lib-color, var(--dx-kraft));
+}
+
+.dx-sidebar-lib {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg);
+  font-weight: 650;
+  color: var(--vp-c-text-1);
+  transition: border-color 0.2s;
+}
+
+.dx-sidebar-lib:hover {
+  border-color: var(--lib-color);
+}
+
+.dx-sidebar-lib small {
+  margin-left: auto;
+  font-weight: 500;
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+}
+
+.dx-sidebar-lib .dx-icon {
+  color: var(--lib-color);
+  font-size: 18px;
+}
+
+/* Large screens have room for wider code; the text keeps a comfortable line length. */
+@media (min-width: 1440px) {
+  .VPContent .VPDoc.has-aside .content-container {
+    max-width: 800px;
+  }
+
+  .vp-doc > div > :is(p, ul, ol) {
+    max-width: 720px;
+  }
+}
+
+/* The playground and the home page use the whole width. */
+.VPPage .dx-page-wide {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+/* `layout: page` leaves Markdown unstyled. */
+.VPPage .dx-page-wide > h1 {
+  color: var(--dx-title);
+  font-size: 34px;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.VPPage .dx-page-wide > p {
+  margin: 6px 0 20px;
+  color: var(--vp-c-text-2);
+}
+
+/* ── Syntax colors for the small highlighter ─────────────────────────────── */
+
+.tok-comment { color: var(--tok-comment); }
+.tok-string { color: var(--tok-string); }
+.tok-keyword { color: var(--tok-keyword); }
+.tok-constant { color: var(--tok-constant); }
+.tok-function { color: var(--tok-function); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

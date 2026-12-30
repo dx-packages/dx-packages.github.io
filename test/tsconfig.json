@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "strict": true,
+    "target": "es2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "lib": ["es2022", "dom"],
+    "types": [],
+    "paths": {
+      "dx-object-js": ["../vendor/dx-object-js/index.d.ts"],
+      "dx-save-js": ["../vendor/dx-save-js/index.d.ts"],
+      "dx-data-js": ["../vendor/dx-data-js/index.d.ts"],
+      "dx-central-js": ["../vendor/dx-central-js/index.d.ts"],
+      "dx-bind-js": ["../vendor/dx-bind-js/index.d.ts"]
+    }
+  },
+  "include": ["../docs/snippets/ts/*.ts"]
+}

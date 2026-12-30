@@ -1,0 +1,34 @@
+{
+  "name": "dx-packages.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The website of DX Packages: documentation, live examples and playground",
+  "homepage": "https://dx-packages.github.io",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "predev": "npm run sync",
+    "dev": "vitepress dev docs",
+    "prebuild": "npm run sync",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "test": "node --test test/*.test.mjs",
+    "test:types": "tsc -p test/tsconfig.json",
+    "check": "npm run sync && npm test && npm run test:types && npm run build"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^6.0.2",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.2",
+    "esbuild": "^0.21.5",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.48"
+  },
+  "license": "MIT"
+}
