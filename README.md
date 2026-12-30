@@ -1,5 +1,7 @@
 # DX Packages website
 
+[![Deploy](https://github.com/dx-packages/dx-packages.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/dx-packages/dx-packages.github.io/actions/workflows/deploy.yml)
+
 The source of <https://dx-packages.github.io>: one website for `dx-object-js`, `dx-save-js`, `dx-data-js`, `dx-central-js` and `dx-bind-js`: documentation in English and Spanish, live demos and a playground. Built with [VitePress](https://vitepress.dev).
 
 ## Develop
