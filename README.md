@@ -72,6 +72,6 @@ vendor/                     the libraries, as the site documents them
 
 ## Brand
 
-- **Mark**: a taped box, with the D and the X on its two faces. `brand/mark.svg` (light backgrounds) and `brand/mark-dark.svg`; in the site it is drawn by `BrandMark.vue`.
+- **Mark**: the edges of a box, a regular hexagon. Some of them form a D (the right half of the lid) and an X; all have the same width and end at the outline. `brand/mark.svg` (light backgrounds) and `brand/mark-dark.svg`; in the site it is drawn by `BrandMark.vue`, and `docs/public/favicon.svg` has thicker lines for browser tabs.
 - **Type**: [Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk) for text, [JetBrains Mono](https://www.jetbrains.com/lp/mono/) for code. Both are open (SIL OFL) and served by the site itself.
 - **Color**: graphite and cardboard, neutral on purpose, so that each library keeps its own color. The variables are at the top of `docs/.vitepress/theme/styles/theme.css`.

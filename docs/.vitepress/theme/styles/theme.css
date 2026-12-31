@@ -189,17 +189,14 @@ select {
   height: 1em;
 }
 
-.dx-mark__lid {
+.dx-mark__box {
   fill: var(--lib-color, var(--dx-kraft));
-}
-
-.dx-mark__tape {
-  fill: color-mix(in srgb, var(--lib-color, var(--dx-kraft)) 55%, #fff);
-}
-
-.dx-mark__lid,
-.dx-mark__tape {
   transition: fill 0.3s;
+}
+
+/* Darker than the letters, which are light here. */
+.dark .dx-mark__box {
+  fill: color-mix(in srgb, var(--lib-color, var(--dx-kraft)) 76%, var(--vp-c-bg));
 }
 
 .VPNavBarTitle .title {
