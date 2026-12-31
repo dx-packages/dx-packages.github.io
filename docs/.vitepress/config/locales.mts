@@ -27,7 +27,7 @@ function nav(locale: Locale): DefaultTheme.NavItem[] {
 
 export const en: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; link?: string } = {
   label: 'English',
-  lang: 'en-US',
+  lang: 'en',
   description:
     'Five small, zero-dependency JavaScript libraries for state, auto-save, configuration and dependency injection. Docs, live examples and playground.',
   themeConfig: {
@@ -49,7 +49,7 @@ export const en: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
 
 export const es: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; link?: string } = {
   label: 'Español',
-  lang: 'es-ES',
+  lang: 'es',
   link: '/es/',
   description:
     'Cinco librerías JavaScript pequeñas y sin dependencias para estado, autoguardado, configuración e inyección de dependencias. Documentación, ejemplos en vivo y playground.',
