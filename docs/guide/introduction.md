@@ -1,6 +1,6 @@
 # Why DX Packages
 
-DX Packages is a set of five small JavaScript libraries. Each one removes a chore that shows up in almost every app:
+DX Packages is a set of small JavaScript libraries. Each one removes a chore that shows up in almost every app:
 
 | The chore | Library | In one line |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ DX Packages is a set of five small JavaScript libraries. Each one removes a chor
 
 ## They work alone, and together
 
-You can adopt a single one without knowing about the rest. When you use several, they fit: DX Save can watch DX Data, DX Central settings can be injected with DX Bind, and DX Object can keep a log without any bookkeeping code. [The tutorial](/guide/full-app) builds a small screen with all five.
+You can adopt a single one without knowing about the rest. When you use several, they fit: DX Save can watch DX Data, DX Central settings can be injected with DX Bind, and DX Object can keep a log without any bookkeeping code. [The tutorial](/guide/full-app) builds a small screen with the libraries working together.
 
 ## How to read these docs
 

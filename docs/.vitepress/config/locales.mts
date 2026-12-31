@@ -29,7 +29,7 @@ export const en: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
   label: 'English',
   lang: 'en',
   description:
-    'Five small, zero-dependency JavaScript libraries for state, auto-save, configuration and dependency injection. Docs, live examples and playground.',
+    'Small, zero-dependency JavaScript libraries for state, auto-save, configuration and dependency injection. Docs, live examples and playground.',
   themeConfig: {
     nav: nav('en'),
     sidebar: sidebarFor('en'),
@@ -52,7 +52,7 @@ export const es: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
   lang: 'es',
   link: '/es/',
   description:
-    'Cinco librerías JavaScript pequeñas y sin dependencias para estado, autoguardado, configuración e inyección de dependencias. Documentación, ejemplos en vivo y playground.',
+    'Librerías JavaScript pequeñas y sin dependencias para estado, autoguardado, configuración e inyección de dependencias. Documentación, ejemplos en vivo y playground.',
   themeConfig: {
     nav: nav('es'),
     sidebar: sidebarFor('es'),

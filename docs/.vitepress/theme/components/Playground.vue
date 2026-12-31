@@ -18,7 +18,7 @@ const { t, locale } = useI18n({
     reset: 'Reset',
     editor: 'Code editor',
     keys: 'Ctrl/⌘ + Enter runs · Esc then Tab leaves the editor',
-    note: 'Only the five DX libraries can be imported. Each run starts from a clean slate.',
+    note: 'Only the DX libraries can be imported. Each run starts from a clean slate.',
     modified: 'edited',
   },
   es: {
@@ -28,7 +28,7 @@ const { t, locale } = useI18n({
     reset: 'Restablecer',
     editor: 'Editor de código',
     keys: 'Ctrl/⌘ + Intro ejecuta · Esc y después Tab para salir del editor',
-    note: 'Solo se pueden importar las cinco librerías DX. Cada ejecución empieza de cero.',
+    note: 'Solo se pueden importar las librerías DX. Cada ejecución empieza de cero.',
     modified: 'editado',
   },
 });

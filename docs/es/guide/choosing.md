@@ -31,4 +31,4 @@ Decir que no a tiempo te ahorra una migración.
 
 - **DX Save + DX Data**: autoguarda cualquier objeto del almacén. [Cómo](/es/save/entities#con-dx-data)
 - **DX Central + DX Bind**: inyecta la configuración donde se usa. [Cómo](/es/bind/recipes#inyectar-los-ajustes-de-dx-central)
-- **Las cinco**: [una pantalla de tareas, de principio a fin](/es/guide/full-app).
+- **Las librerías juntas**: [una pantalla de tareas, de principio a fin](/es/guide/full-app).

@@ -62,5 +62,5 @@ export const PLAYGROUND_EXAMPLES = {
     ['bind/recipe-singletons', 'Recipe: lazy singletons', 'Receta: singletons perezosos'],
     ['bind/recipe-config', 'Recipe: inject DX Central', 'Receta: inyectar DX Central'],
   ],
-  recipes: [['recipes/full-app', 'All five libraries, one app', 'Las cinco librerías en una app']],
+  recipes: [['recipes/full-app', 'The libraries together, in one app', 'Las librerías juntas, en una app']],
 };

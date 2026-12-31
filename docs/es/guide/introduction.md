@@ -1,6 +1,6 @@
 # Por qué DX Packages
 
-DX Packages reúne cinco librerías JavaScript pequeñas. Cada una elimina una tarea repetitiva que aparece en casi cualquier aplicación:
+DX Packages reúne librerías JavaScript pequeñas. Cada una elimina una tarea repetitiva que aparece en casi cualquier aplicación:
 
 | La tarea | Librería | En una línea |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ DX Packages reúne cinco librerías JavaScript pequeñas. Cada una elimina una t
 
 ## Funcionan solas, y juntas
 
-Puedes adoptar una sola sin saber nada de las demás. Si usas varias, encajan: DX Save puede vigilar DX Data, los ajustes de DX Central se pueden inyectar con DX Bind, y DX Object puede llevar un registro sin código extra. [El tutorial](/es/guide/full-app) construye una pantalla pequeña con las cinco.
+Puedes adoptar una sola sin saber nada de las demás. Si usas varias, encajan: DX Save puede vigilar DX Data, los ajustes de DX Central se pueden inyectar con DX Bind, y DX Object puede llevar un registro sin código extra. [El tutorial](/es/guide/full-app) construye una pantalla pequeña con las librerías trabajando juntas.
 
 ## Cómo leer esta documentación
 

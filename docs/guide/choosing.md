@@ -31,4 +31,4 @@ Saying no early saves you a migration later.
 
 - **DX Save + DX Data**: auto-save any object of the store. [How](/save/entities#with-dx-data)
 - **DX Central + DX Bind**: inject the configuration where it is used. [How](/bind/recipes#inject-dx-central-settings)
-- **All five**: [a task screen, end to end](/guide/full-app).
+- **The libraries together**: [a task screen, end to end](/guide/full-app).

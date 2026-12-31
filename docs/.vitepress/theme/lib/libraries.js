@@ -1,4 +1,4 @@
-// The five libraries, shared by the theme components and the site configuration.
+// The libraries, shared by the theme components and the site configuration.
 // Versions and sizes are not here: they are read from vendor/ at build time.
 
 export const LIBRARIES = [
