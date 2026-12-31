@@ -11,6 +11,7 @@ const SITE = 'https://dx-packages.github.io';
 
 // Examples import the packages by name; they resolve to the copies in vendor/.
 const vendor = (name: string) => fileURLToPath(new URL(`../../vendor/${name}/index.js`, import.meta.url));
+const component = (name: string) => fileURLToPath(new URL(`./theme/components/${name}.vue`, import.meta.url));
 const PACKAGES = ['dx-object-js', 'dx-save-js', 'dx-data-js', 'dx-central-js', 'dx-bind-js'];
 
 export default defineConfig({
@@ -78,12 +79,16 @@ export default defineConfig({
         miniSearch: { searchOptions: { fuzzy: (term) => (term.length > 4 ? 0.2 : false) } },
       },
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/okzgn' }],
   },
 
   vite: {
     resolve: {
-      alias: PACKAGES.map((name) => ({ find: new RegExp(`^${name}$`), replacement: vendor(name) })),
+      alias: [
+        ...PACKAGES.map((name) => ({ find: new RegExp(`^${name}$`), replacement: vendor(name) })),
+        // Parts of the default theme replaced by ours.
+        { find: /^.*\/VPNavBar\.vue$/, replacement: component('NavBar') },
+        { find: /^.*\/VPSwitchAppearance\.vue$/, replacement: component('ThemeSwitch') },
+      ],
     },
     worker: { format: 'es' },
   },

@@ -59,8 +59,6 @@ export const es: LocaleSpecificConfig<DefaultTheme.Config> & { label: string; li
     outline: { level: [2, 3], label: 'En esta página' },
     docFooter: { prev: 'Anterior', next: 'Siguiente' },
     darkModeSwitchLabel: 'Apariencia',
-    lightModeSwitchTitle: 'Cambiar a tema claro',
-    darkModeSwitchTitle: 'Cambiar a tema oscuro',
     sidebarMenuLabel: 'Menú',
     returnToTopLabel: 'Volver arriba',
     langMenuLabel: 'Cambiar idioma',
